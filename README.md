@@ -1,6 +1,4 @@
-Devise Api Authentication
-
-## Overview
+# Devise Api Authentication
 
 
 ## Tech Stack
